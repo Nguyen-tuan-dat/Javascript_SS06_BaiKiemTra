@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyễn Tuấn Đạt</title>
+</head>
+<body>
+    <script>
+    console.log("Câu 1: Biến đổi và Kiểm tra dữ liệu"); 
+    let str = "Quý, Nam, Lan, Hùng, Nam";
+    let students = str.split(", ");
+    console.log("Mảng students ban đầu: " + students);
+    students.reverse();
+    console.log("Mảng students sau khi đảo là: " + students);
+    if(students.indexOf("Lan") !== -1) {
+        console.log("Tên Lan tồn tại trong mảng");
+    } else {
+        console.log("Tên Lan không tồn tại trong mảng");
+    }
+    let indexNam = students.indexOf("Nam");
+    console.log("Vị trí đầu tiên của Nam là: " + indexNam);
+
+    console.log("Phương thức này có làm thay đổi mảng gốc");
+
+    console.log("Câu 2: So sánh hiệu quả vòng lặp");
+    let arr = [100, 200, 300, 400];
+    for(const element of arr) {
+        console.log(element);
+    }
+    for (const index in arr) {
+        console.log(index);
+    }
+    let sum = 0;
+    for (let i = 0; i < arr.length; i++) {
+        if(i % 2 === 0) {
+            sum += arr[i];
+        }
+    }
+    console.log("Tổng các phần tử ở vị trí index chẵn là:", sum);
+    </script>
+</body>
+</html>
